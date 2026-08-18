@@ -47,7 +47,7 @@ The interface needed to:
 ## Links
 
 - Solution URL: [GitHub Repository](https://github.com/dlewisSTL/Bento-Grid)
-- Live Site URL: [Live Demo](https://browser-extension-manager-eight-eta.vercel.app)
+- Live Site URL: [Live Demo](https://bento-grid-ashy-seven.vercel.app)
 
 ---
 
